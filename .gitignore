@@ -1,0 +1,13 @@
+.DS_Store
+._*
+/release/
+/올리기.sh
+*.musicxml
+*.mxl
+*.nwc
+*.nwctxt
+*.bdb
+*.pptx
+*.pdf
+*.wav
+*.mp3
