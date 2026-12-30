@@ -12,8 +12,8 @@
 
 | 컴퓨터 | 파일 |
 |---|---|
-| Windows (64비트) | `HymnScoreStudio-Basic-1.0.11-windows-x64-setup.exe` |
-| Mac (애플 실리콘, M1 이후) | `HymnScoreStudio-Basic-1.0.11-mac-arm64.dmg` |
+| Windows (64비트) | `HymnScoreStudio-Basic-1.0.12-windows-x64-setup.exe` |
+| Mac (애플 실리콘, M1 이후) | `HymnScoreStudio-Basic-1.0.12-mac-arm64.dmg` |
 
 유료 인증서로 서명하지 않아 처음 열 때 경고가 나옵니다.
 
